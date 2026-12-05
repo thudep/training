@@ -30,10 +30,10 @@ print(f"sum={total}, elapsed={elapsed:.4f} s")
 ```python
 import timeit
 
-number = 100_000
-elapsed = timeit.timeit("sum(range(1000))", number=number)
+NUMBER = 100_000
+elapsed = timeit.timeit("sum(range(1000))", number=NUMBER)
 print(elapsed)  # 总时间
-print(elapsed / number)  # 平均时间
+print(elapsed / NUMBER)  # 平均时间
 ```
 
 ### 绝对时间读取

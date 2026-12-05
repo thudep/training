@@ -139,10 +139,11 @@ with h5py.File("spectrum.h5", "w") as file:
 
 ```python
 import h5py
+import numpy as np
 
 with h5py.File("spectrum.h5", "r") as file:
-    counts = file["spectrum/counts"][:]
-    edges = file["spectrum/energy_edges_MeV"][:]
+    counts = np.asarray(file["spectrum/counts"][:])
+    edges = np.asarray(file["spectrum/energy_edges_MeV"][:])
     print(counts.shape, edges.shape)
     print(dict(file.attrs))
     print(dict(file["spectrum/counts"].attrs))
