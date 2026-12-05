@@ -19,6 +19,12 @@
     - [代码规范](./python/code_standards.md)
     - [Pythonic 代码](./python/pythonic_code.md)
   - 常用 Python 包
+    - [环境配置](./python/packages/environment.md)
+    - [时间与进度管理](./python/packages/timing.md)
+    - [高效数值计算](./python/packages/numpy.md)
+    - [文件交互](./python/packages/file_io.md)
+    - [参数配置](./python/packages/config.md)
+    - [数据可视化](./python/packages/plotting.md)
   - 深度学习基础与 PyTorch
 - MATLAB 培训
   - MATLAB 基础
