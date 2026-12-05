@@ -65,7 +65,7 @@ with open("data.csv", newline="", encoding="utf-8") as file:
         print(row["detector"], row["energy_MeV"], row["counts"])
 ```
 
-如果文件全部是数值, 用 NumPy 读写更方便:
+如果[文件](https://git.tsinghua.edu.cn/dep-training/python-example/-/blob/master/data/Co60_Spectrum.csv)全部是数值, 用 NumPy 读写更方便:
 
 ```python
 import numpy as np
