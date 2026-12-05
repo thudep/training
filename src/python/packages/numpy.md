@@ -247,6 +247,7 @@ print(np.where(counts > 10, counts, 0))     # [ 0 12  0 20]
 ```python
 import numpy as np
 
+counts = np.array([5, 12, 8, 20])
 indices = np.where(counts > 10)
 print(indices)          # (array([1, 3]),)
 print(counts[indices])  # [12 20]
