@@ -25,6 +25,7 @@
     - [文件交互](./python/packages/file_io.md)
     - [参数配置](./python/packages/config.md)
     - [数据可视化](./python/packages/plotting.md)
+    - [综合案例](./python/packages/case.md)
   - 深度学习基础与 PyTorch
 - MATLAB 培训
   - MATLAB 基础
