@@ -35,7 +35,10 @@
   - LaTeX
   - Typst
 - AI 使用培训
-  - AI Agent
+  - [领取清华算力券与申请 API Key](./agent/compute.md)
+  - [DeepSeek Harness 安装与接入](./agent/harness.md)
+  - [进阶：Codex CLI 安装与第三方模型接入](./agent/codex.md)
+  - [Agent 使用技巧与练习](./agent/practice.md)
 
 # 培训视频
 

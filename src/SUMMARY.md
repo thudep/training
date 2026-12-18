@@ -30,3 +30,10 @@
   - [参数配置](./python/packages/config.md)
   - [数据可视化](./python/packages/plotting.md)
   - [综合案例](./python/packages/case.md)
+
+# AI 使用培训
+
+- [领取清华算力券与申请 API Key](./agent/compute.md)
+- [DeepSeek Harness 安装与接入](./agent/harness.md)
+- [进阶：Codex CLI 安装与第三方模型接入](./agent/codex.md)
+- [Agent 使用技巧与练习](./agent/practice.md)
