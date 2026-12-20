@@ -36,4 +36,4 @@
 - **对话正常，联网搜索却报 402。** Desktop `0.2.3-alpha.2` 有用户遇到过切换第三方模型后，搜索仍走 DeepSeek 账户的情况。先确认是搜索报错，还是普通对话也失败。 [问题记录](https://github.com/deepseek-ai/deepseek-harness/discussions/15600)
 - **重新登录后，模型或推理强度变了。** 新会话的默认值曾会被重置。先重新选好模型与强度，`0.3.0-rc.1` 的发布说明已列出这项修复。 [版本说明](https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1)
 
-接下来可以做 [Agent 使用练习](./practice.md)。想用终端的同学可以先看 [Codex CLI](./codex.md)。
+接下来做 [Agent 使用技巧与练习](./practice.md)，用桌面版完成一次从读取笔记到核对产物的任务。

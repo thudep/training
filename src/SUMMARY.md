@@ -33,7 +33,9 @@
 
 # AI 使用培训
 
+- [什么是 Agent](./agent/intro.md)
+- [主流 Agent Harness 怎么选](./agent/tools.md)
 - [领取清华算力券与申请 API Key](./agent/compute.md)
 - [DeepSeek Harness 安装与接入](./agent/harness.md)
-- [进阶：Codex CLI 安装与第三方模型接入](./agent/codex.md)
 - [Agent 使用技巧与练习](./agent/practice.md)
+- [进阶：Codex CLI 安装与第三方模型接入](./agent/codex.md)

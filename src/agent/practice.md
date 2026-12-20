@@ -1,6 +1,6 @@
 # Agent 使用技巧与练习
 
-## 先试一次：给自己做一张学习清单
+## 给自己做一张学习清单
 
 在电脑上新建一个「科协练习」文件夹，用记事本新建 `notes.txt`，写下下面三行。然后用 DSH 或 Codex 打开这个文件夹。
 
@@ -56,3 +56,5 @@ description: 把学习笔记整理成 Markdown 清单，用于复盘课程和安
 ### 规范：把共享约定写进项目
 
 如果你用 Codex，可以在自己的练习文件夹里新建 `AGENTS.md`，写上“保留原始笔记。生成的清单用 Markdown 保存，文件名加 `-checklist` 后缀”。下次整理另一门课的笔记时，检查 Agent 有没有照做。 [Codex 的 AGENTS.md 指南](https://developers.openai.com/codex/guides/agents-md/) · [HumanLayer：精简项目指令](https://www.humanlayer.dev/blog/writing-a-good-claude-md)
+
+想用终端完成同样的任务，可以继续学习 [Codex CLI 安装与第三方模型接入](./codex.md)。

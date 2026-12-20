@@ -21,7 +21,7 @@ codex --version
 
 ## 接入并行智算云
 
-使用 [第一节](./compute.md) 申请的并行智算云 API Key，通过 **Responses API** 调用 `DeepSeek-V4.1-Flash-1214`。
+使用 [算力与密钥准备](./compute.md) 中申请的并行智算云 API Key，通过 **Responses API** 调用 `DeepSeek-V4.1-Flash-1214`。
 
 1. 打开 Codex 配置文件，Windows 用 `%USERPROFILE%\.codex\config.toml`，WSL 用 `~/.codex/config.toml`。没有就新建。已有配置时，把 `model` 和 `model_provider` 放在第一个方括号标题之前，同名配置只保留一份。 [Codex 配置参考](https://learn.chatgpt.com/docs/config-file/config-reference)
 
@@ -73,4 +73,4 @@ codex
 | HTTP 404 | 对照服务商文档检查 API 基础地址、Responses 请求路径和模型 ID。 |
 | 能对话，工具调用仍报错 | 检查终端给出的错误，区分本地操作审批与服务商的工具调用、流式输出兼容问题。 |
 
-接下来做 [Agent 使用技巧与练习](./practice.md)。
+可以在 Codex CLI 中重做 [学习清单练习](./practice.md)，对照桌面版的工具调用、权限提示和文件产物。
